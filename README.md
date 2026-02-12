@@ -1,0 +1,1 @@
+# uk-housing-awaabs-law-core
